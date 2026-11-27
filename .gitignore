@@ -1,0 +1,20 @@
+.gradle/
+build/
+/app/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+/tools/private.pem
+/dist/
+keystore.properties
+*.jks
+*.keystore
+.DS_Store
+.wrangler/
+# Internal ops notes and local tooling, kept out of the public repo
+/.claude/
+/RELEASE_HANDOFF.md
+/CLAUDE_DEPLOY_HANDOFF.md
+# Landing page is its own git repo
+/sites/

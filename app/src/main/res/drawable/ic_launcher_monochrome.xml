@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon layer (Android 13+): same shapes as ic_launcher_foreground, the phone outline cut out of the tile. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M26,34 h15 a12,12 0 0 1 0,24 h-6 v16 h-9 z M35,42 v8 h6 a4,4 0 0 0 0,-8 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M58,40 h20 a5,5 0 0 1 5,5 v24 a5,5 0 0 1 -5,5 h-20 a5,5 0 0 1 -5,-5 v-24 a5,5 0 0 1 5,-5 z M62,45 h12 a2,2 0 0 1 2,2 v20 a2,2 0 0 1 -2,2 h-12 a2,2 0 0 1 -2,-2 v-20 a2,2 0 0 1 2,-2 z M63,48 v16 h10 v-16 z" />
+</vector>

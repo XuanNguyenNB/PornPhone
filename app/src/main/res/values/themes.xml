@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.PornPhone" parent="android:Theme.Material.Light.NoActionBar" />
+    <color name="ic_launcher_background">#000000</color>
+</resources>
